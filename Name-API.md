@@ -1,11 +1,11 @@
 Name API supports:
 - Person's gender detection ([AiNameGenderize](https://github.com/aspose-email-cloud/aspose-email-cloud-dotnet/blob/master/docs/EmailApi.md#AiNameGenderize))
-- Format name
-- Compare names
-- Expand name into list of possible alternatives
-- Complete name
-- Parse out a person's name from an email address
-- Parse name to components
+- Format name ([AiNameFormat](https://github.com/aspose-email-cloud/aspose-email-cloud-dotnet/blob/master/docs/EmailApi.md#AiNameFormat))
+- Compare names ([AiNameMatch](https://github.com/aspose-email-cloud/aspose-email-cloud-dotnet/blob/master/docs/EmailApi.md#AiNameMatch))
+- Expand name into list of possible alternatives ([AiNameExpand](https://github.com/aspose-email-cloud/aspose-email-cloud-dotnet/blob/master/docs/EmailApi.md#AiNameExpand))
+- Complete name ([AiNameComplete](https://github.com/aspose-email-cloud/aspose-email-cloud-dotnet/blob/master/docs/EmailApi.md#AiNameComplete))
+- Parse out a person's name from an email address ([AiNameParseEmailAddress](https://github.com/aspose-email-cloud/aspose-email-cloud-dotnet/blob/master/docs/EmailApi.md#AiNameParseEmailAddress))
+- Parse name to components ([AiNameParse](https://github.com/aspose-email-cloud/aspose-email-cloud-dotnet/blob/master/docs/EmailApi.md#AiNameParse))
 
 See examples below:
 - Detect a person's gender by name
