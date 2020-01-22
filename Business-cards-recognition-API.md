@@ -1,4 +1,3 @@
-# Business card recognition API
 Use AiBcrParseStorage/AiBcrParseStorageAsync methods to recognize VCard from image located on storage:
 ```csharp
 // Upload a business card image to storage
