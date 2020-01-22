@@ -1,4 +1,4 @@
-Use AiBcrParseStorage/AiBcrParseStorageAsync methods to recognize VCard from image located on storage:
+Use [AiBcrParseStorage](../../blob/master/docs/EmailApi.md#aibcrparsestorage)/[AiBcrParseStorageAsync](../../blob/master/docs/EmailApi.md#aibcrparsestorageasync) methods to recognize VCard from image located on storage:
 ```csharp
 // Upload a business card image to storage
 var storageName = "First Storage"; //Your storage name
@@ -46,7 +46,7 @@ foreach(var primitiveProperty in primitiveProperties)
 }
 ```
 
-If image is not located on storage yet, it can be converted to Base64 and parsed using AiBcrParse/AiBcrParseAsync methods:
+If image is not located on storage yet, it can be converted to Base64 and parsed using [AiBcrParse](../../blob/master/docs/EmailApi.md#aibcrparse)/[AiBcrParseAsync](../../blob/master/docs/EmailApi.md#aibcrparseasync) methods:
 ```csharp
 //Read image from file and convert it to Base64 string
 var bytes = File.ReadAllBytes("some/business/card/image/file/on/disk");
