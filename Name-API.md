@@ -1,5 +1,5 @@
 Name API supports:
-- Person's gender detection
+- Person's gender detection ([AiNameGenderize](https://github.com/aspose-email-cloud/aspose-email-cloud-dotnet/blob/master/docs/EmailApi.md#AiNameGenderize))
 - Format name
 - Compare names
 - Expand name into list of possible alternatives
