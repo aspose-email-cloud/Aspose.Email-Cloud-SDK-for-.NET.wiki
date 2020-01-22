@@ -1,1 +1,1 @@
-Welcome to the aspose-email-cloud-dotnet wiki!
+Welcome to the Aspose.Email Cloud SDK for .NET wiki!
