@@ -17,7 +17,7 @@ var request = new CreateCalendarRequest(fileName,
                 new HierarchicalObject("ORGANIZER", null,
                     new List<BaseObject>
                     {
-                        new PrimitiveObject("ADDRESS", null, "organizer@am.ru"),
+                        new PrimitiveObject("ADDRESS", null, "organizer@aspose.com"),
                         new PrimitiveObject("DISPLAYNAME", null, "Piu Man")
                     }),
                 new HierarchicalObject("ATTENDEES", null,
@@ -26,7 +26,7 @@ var request = new CreateCalendarRequest(fileName,
                         new IndexedHierarchicalObject("ATTENDEE", null, 0,
                             new List<BaseObject>
                             {
-                                new PrimitiveObject("ADDRESS", null, "attendee@am.ru"),
+                                new PrimitiveObject("ADDRESS", null, "attendee@aspose.com"),
                                 new PrimitiveObject("DISPLAYNAME", null,
                                     "Attendee Name")
                             })
@@ -53,11 +53,11 @@ var calendar = new CalendarDto
 {
     Attendees = new List<MailAddress>
     {
-        new MailAddress("Attendee Name", "attendee@am.ru", "Accepted")
+        new MailAddress("Attendee Name", "attendee@aspose.com", "Accepted")
     },
     Description = "Some description",
     Summary = "Some summary",
-    Organizer = new MailAddress("Organizer Name", "organizer@am.ru", null),
+    Organizer = new MailAddress("Organizer Name", "organizer@aspose.com", null),
     StartDate = DateTime.UtcNow.AddDays(1).AddHours(12),
     EndDate = DateTime.UtcNow.AddDays(1).AddHours(13),
     Location = "Some location"
@@ -93,8 +93,8 @@ Create [**EmailDto**](https://github.com/aspose-email-cloud/aspose-email-cloud-d
 var email = new EmailDto
 {
     AlternateViews = new List<AlternateView> {alternate},
-    From = new MailAddress("From address", "organizer@am.ru", "Accepted"),
-    To = new List<MailAddress> {new MailAddress("To address", "attendee@am.ru", null)},
+    From = new MailAddress("From address", "organizer@aspose.com", "Accepted"),
+    To = new List<MailAddress> {new MailAddress("To address", "attendee@aspose.com", null)},
     Subject = "Some subject",
     Body = "Some body"
 };
@@ -107,21 +107,21 @@ await emailApi.SaveEmailModelAsync(
         new StorageModelRqOfEmailDto(email,
             folderLocation)));
 ```
-Also, the email can be sent to `attendee@am.ru` using built-in email client:
+Also, the email can be sent to `attendee@aspose.com` using built-in email client:
 ```csharp
 //First, if there is no email client account configuration on storage:
 //Create an IMAP account
 var imapFile = $"{Guid.NewGuid().ToString()}.account";
 var imap = new SaveMailAccountRequest(
     new SaveEmailAccountRequest(
-        "imap.am.ru", 993, "organizer@am.ru", "Auto", "IMAP", "IMAP account",
+        "imap.aspose.com", 993, "organizer@aspose.com", "Auto", "IMAP", "IMAP account",
         new StorageFileLocation(StorageName, folder, imapFile), "OrganizerPassword"));
 await emailApi.SaveMailAccountAsync(imap);
 //Create a SMTP account
 var smtpFile = $"{Guid.NewGuid().ToString()}.account";
 var smtp = new SaveMailAccountRequest(
     new SaveEmailAccountRequest(
-        "smtp.am.ru", 465, "organizer@am.ru", "Auto", "SMTP", "SMTP account",
+        "smtp.aspose.com", 465, "organizer@aspose.com", "Auto", "SMTP", "SMTP account",
         new StorageFileLocation(StorageName, folder, smtpFile), "OrganizerPassword"));
 await emailApi.SaveMailAccountAsync(smtp);
 
