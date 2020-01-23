@@ -172,7 +172,7 @@ var contact = new ContactDto
 ```
 Here `EnumWithCustom` is an enumeration with the custom value support. It has 2 fields: `Value` and `Description`. `Description` field is used only if `Value` is `"Custom"`. For example, if you want to create a phone number with the category `"For friends"`:
 
-```
+```csharp
 number.Category = new EnumWithCustomOfPhoneNumberCategory("Custom", "For friends");
 ```
 
